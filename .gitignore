@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*keypair*.json
+*wallet*.json
+.biq-spend-ledger.json
+*.log
+.DS_Store
+Thumbs.db

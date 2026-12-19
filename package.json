@@ -1,0 +1,60 @@
+{
+  "name": "solana-agent-kit-biq-x402",
+  "version": "1.0.0",
+  "description": "Solana Agent Kit v2 plugin for the Blockchain IQ x402 pay-per-call crypto data API (dual-rail Solana + Base USDC, 5-layer spending safeguards, dynamic 63-endpoint catalog discovery, pre-trade risk guard, and hybrid EIP-712 + post-quantum oracle verification).",
+  "license": "MIT",
+  "author": "XYZyrAI",
+  "homepage": "https://github.com/XYZyrAI/solana-agent-kit-biq-x402#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XYZyrAI/solana-agent-kit-biq-x402.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/test/*.test.js",
+    "demo": "tsc && node dist/scripts/demo.js",
+    "quote": "tsc && node dist/scripts/quote.js",
+    "catalog": "tsc && node dist/scripts/catalog.js",
+    "paid-call": "tsc && node dist/scripts/paid-call.js"
+  },
+  "keywords": [
+    "solana",
+    "solana-agent-kit",
+    "x402",
+    "blockchain-iq",
+    "usdc",
+    "base",
+    "ai-agents",
+    "crypto-data",
+    "post-quantum"
+  ],
+  "dependencies": {
+    "@noble/post-quantum": "^0.8.0",
+    "@solana/kit": "^8.6.0",
+    "@solana/web3.js": "^1.98.2",
+    "@x402/core": "2.34.0",
+    "@x402/evm": "2.34.0",
+    "@x402/fetch": "2.34.0",
+    "@x402/svm": "2.34.0",
+    "bs58": "^6.0.0",
+    "solana-agent-kit": "2.0.10",
+    "viem": "^2.58.13",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
